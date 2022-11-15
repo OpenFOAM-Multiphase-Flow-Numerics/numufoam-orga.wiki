@@ -2,12 +2,12 @@
 
 ## SIG naming
 
-* Do we stick with NuMuFoam? Other suggestions:
+* We stick to NuMuFoam. 
 
 ## Repository setup
 
-* Repository name.
-* Mirroring the Multiphase Comittee.
+* Repository name: numufoam.
+* Mirroring the Multiphase Committee.
 
 ## Method design 
 
@@ -17,10 +17,6 @@
 ## Meeting frequency
 
 
-
 ## Documentation 
 
 * Doxygen?
-
-
-
