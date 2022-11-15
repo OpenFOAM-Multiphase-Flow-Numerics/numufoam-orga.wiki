@@ -13,6 +13,11 @@
 
 * Tomislav: [KISS](https://en.wikipedia.org/wiki/KISS_principle) - no templates, no macros, simple object-oriented RTS model hierarchies to make it possible for Ph.D. students and other researchers with limited OpenFOAM and C++ knowledge to contribute. Using macros for type instantiation with templates on top leads to complicated compiler errors difficult to understand for non-C++ experts. 
 
+I think what we need can be modeled with a simple object-oriented hierarchy
+
+![](https://drive.google.com/file/d/121dd0SwXl2ju0XACUVzL2RCBzm-ht83G/view?usp=sharing)
+
+
 ## Meeting frequency
 
 ## Documentation 
