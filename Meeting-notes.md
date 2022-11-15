@@ -15,7 +15,7 @@
 
 I think what we need can be modeled with a simple object-oriented hierarchy
 
-![](https://drive.google.com/file/d/1rsuQNdgOtQ72juphMlRcxcbzN1SkiKDS/view?usp=sharing)
+![title](https://drive.google.com/file/d/1rsuQNdgOtQ72juphMlRcxcbzN1SkiKDS/view?usp=sharing)
 
 ## Meeting frequency
 
