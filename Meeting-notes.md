@@ -16,6 +16,9 @@
 
 ## Meeting frequency
 
+* Monthly meeting
+
 ## Documentation 
 
-* Doxygen?
+* Doxygen: for code-internal comments.
+* Static github pages for usage/development how-tos.
