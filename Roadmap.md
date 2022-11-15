@@ -1,6 +1,6 @@
 # Normal orientation convention for all methods
 
-$\mathbf{n}_c = -\nabla_c \alpha$
+$\mathbf{n}_c = -(\nabla \alpha)_c$
 
 # Improving PLIC reconstruction 
 
