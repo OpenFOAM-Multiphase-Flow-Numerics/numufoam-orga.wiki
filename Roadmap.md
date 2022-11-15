@@ -1,3 +1,4 @@
+
 # Improving PLIC reconstruction 
 
 ## Interface reconstruction using face fractions
@@ -9,6 +10,11 @@
 # Improving isoAdvector for large CFL condition
 
 # Spurious velocities from the jump in the density 
+
+
+
+
+# Normal orientation convention for all methods
 
 # Surface tension  
 
