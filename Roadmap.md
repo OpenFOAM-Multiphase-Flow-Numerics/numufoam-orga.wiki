@@ -1,6 +1,10 @@
 # Improving PLIC reconstruction 
 
-* Interface reconstruction using face fractions
+## Interface reconstruction using face fractions
+
+## Modified Swartz
+
+## Near-wall reconstruction (wetting)
 
 # Improving isoAdvector for large CFL condition
 
