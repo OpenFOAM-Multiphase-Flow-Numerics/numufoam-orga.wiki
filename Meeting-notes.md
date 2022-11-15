@@ -16,7 +16,6 @@
 
 ## Meeting frequency
 
-
 ## Documentation 
 
 * Doxygen?
