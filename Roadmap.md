@@ -1,3 +1,6 @@
+# Normal orientation convention for all methods
+
+$\mathbf{n}_c = -\nabla_c \alpha$
 
 # Improving PLIC reconstruction 
 
@@ -10,9 +13,6 @@
 # Improving isoAdvector for large CFL condition
 
 # Spurious velocities from the jump in the density 
-
-
-
 
 # Normal orientation convention for all methods
 
